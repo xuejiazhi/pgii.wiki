@@ -65,6 +65,7 @@ pgii 是一个PostgreSql cli的工具,对PostgreSql 在CMD或者,采用Golang进
 ```
 #### 指令示例
 > ![image](https://user-images.githubusercontent.com/16795993/227191313-f14b9a76-0cd2-44d1-b427-8ac9b895da82.png)
+
 ###  2.2.2 show sc|schema
 #### 功能说明
 ```bash
@@ -73,3 +74,14 @@ pgii 是一个PostgreSql cli的工具,对PostgreSql 在CMD或者,采用Golang进
 ```
 #### 指令示例
 > ![image](https://user-images.githubusercontent.com/16795993/227191951-1ab95a57-ee18-49c3-99b9-d57968e83e54.png)
+
+###  2.2.2 show tb|table
+#### 功能说明
+```bash
+   功能： 用于查看数据库的相关表信息,可以使用filter,可以过滤TABLENAME包含value的记录，也可以使用equal 为全等于的值；
+   用法： show tb|table [filter|equal] [value]
+          filter   用于过滤table_name中含有value的值
+          equal    用于过滤table_name中等于value的值
+```
+#### 指令示例
+> ![image](https://user-images.githubusercontent.com/16795993/227193420-8ddfed99-4d08-4996-afd2-de31df942752.png)
