@@ -39,3 +39,10 @@ pgii 是一个PostgreSql cli的工具,对PostgreSql 在CMD或者,采用Golang进
 > 通过上述命令选择数据库,通过 show selectdb;可以查看当前选择的数据库 <br/> 
 > ![image](https://user-images.githubusercontent.com/16795993/227186853-d1f2488f-283c-40f8-bc9d-5d5056743d1a.png)
 
+###  2.1.1 use sc|schema
+```bash
+   功能：用用于选择数据库模式,选中模式后，可以使用show sc 或 show schema 查看当前选中的模式
+   用法： use sc|schema <schemaName>
+          schemaName  模式名称
+```
+
