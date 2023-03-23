@@ -26,11 +26,11 @@ pgii 是一个PostgreSql cli的工具,对PostgreSql 在CMD或者,采用Golang进
 
 # 二、指令说明
 ## 2.1 use 指令
-**use <db|database>**
+###  2.1.1 use <db|database>
 ```bash
    功能：用于选择数据库,选中数据后，可以使用show db 或 show selectdb 查看当前选中的数据库
 ```
-## 2.2 use指令示例
+### 2.1.2 use <db|database>指令示例
 > ![image](https://user-images.githubusercontent.com/16795993/227183871-702ab1b8-c629-4241-820b-4bea6854af3c.png) <br />
 > 通过上述命令选择数据库,通过 show db;可以查看当前选择的数据库 <br/> 
 > ![image](https://user-images.githubusercontent.com/16795993/227184971-27d98067-fbaa-4f83-9a17-7ff5a18a3bc9.png)
