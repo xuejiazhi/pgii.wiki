@@ -107,8 +107,8 @@ pgii 是一个PostgreSql cli的工具,对PostgreSql 在CMD或者,采用Golang进
 ```bash
    功能： 用于查看数据库的相关触发器信息,使用filter,可以过滤触发器包含value的记录，equal 为全等于；
    用法： show tg|trigger [filter|equal] [value]
-          filter   用于过滤view_name中含有value的值
-          equal    用于过滤view_name中等于value的值
+          filter   用于过滤trigger_name中含有value的值
+          equal    用于过滤trigger_name中等于value的值
 ```
 #### 指令示例
 > ![image](https://user-images.githubusercontent.com/16795993/227196689-0672f9e0-1d42-49d0-afc8-290424a0bfd1.png)<br />
