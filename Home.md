@@ -34,5 +34,6 @@ pgii 是一个PostgreSql cli的工具,对PostgreSql 在CMD或者,采用Golang进
 > ![image](https://user-images.githubusercontent.com/16795993/227183871-702ab1b8-c629-4241-820b-4bea6854af3c.png) <br />
 > 通过上述命令选择数据库,通过 show db;可以查看当前选择的数据库 <br/> 
 > ![image](https://user-images.githubusercontent.com/16795993/227184971-27d98067-fbaa-4f83-9a17-7ff5a18a3bc9.png)
+> 通过上述命令选择数据库,通过 show selectdb;可以查看当前选择的数据库 <br/> 
 > ![image](https://user-images.githubusercontent.com/16795993/227186853-d1f2488f-283c-40f8-bc9d-5d5056743d1a.png)
 
