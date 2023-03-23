@@ -112,3 +112,12 @@ pgii 是一个PostgreSql cli的工具,对PostgreSql 在CMD或者,采用Golang进
 ```
 #### 指令示例
 > ![image](https://user-images.githubusercontent.com/16795993/227196689-0672f9e0-1d42-49d0-afc8-290424a0bfd1.png)<br />
+
+###  2.2.5 show ver|version
+#### 功能说明
+```bash
+   功能： 用于查看数据库的相关版本信息；
+   用法： show ver|version
+```
+#### 指令示例
+> ![image](https://user-images.githubusercontent.com/16795993/227198415-4c5c7e1e-797a-435d-ad9d-c97e1876da65.png)
