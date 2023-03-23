@@ -19,5 +19,5 @@ pgii 是一个PostgreSql cli的工具,对PostgreSql 在CMD或者,采用Golang进
       [-p|--password]  数据库密码  # eg: -p postgres | --password=postgres
       [-d|--db] 选择的数据库 默认为postgres # eg: -d postgres | --db=postgres
       [--port] 指定的端口 # eg: --port=5432
-
+```
 ![image](https://user-images.githubusercontent.com/16795993/227181548-f3a29f40-5e38-4673-9fd2-c8ff63033915.png)
