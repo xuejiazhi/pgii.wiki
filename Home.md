@@ -1,3 +1,4 @@
+#  说明
 # 一个postgreSql的Cli工具
 [![imi License](https://img.shields.io/badge/license-MIT-green)](https://github.com/xuejiazhi/pgii/blob/main/LICENSE)
 
