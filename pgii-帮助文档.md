@@ -85,3 +85,14 @@ pgii 是一个PostgreSql cli的工具,对PostgreSql 在CMD或者,采用Golang进
 ```
 #### 指令示例
 > ![image](https://user-images.githubusercontent.com/16795993/227193420-8ddfed99-4d08-4996-afd2-de31df942752.png)
+
+###  2.2.3 show vw|view
+#### 功能说明
+```bash
+   功能： 用于查看数据库的相关视图信息,可以过滤VIEWNAMW包含value的记录，也可以使用equal 为全等于的值；
+   用法： show vw|view [filter|equal] [value]
+          filter   用于过滤view_name中含有value的值
+          equal    用于过滤view_name中等于value的值
+```
+#### 指令示例
+![image](https://user-images.githubusercontent.com/16795993/227194377-af21ae92-1bc2-4aac-9cb0-0498957de85b.png)<br />
