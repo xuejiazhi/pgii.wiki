@@ -56,4 +56,10 @@ pgii 是一个PostgreSql cli的工具,对PostgreSql 在CMD或者,采用Golang进
 > 通过上述命令选择数据库模式,通过 show selectdb;可以查看当前选择的数据库模式 <br/> 
 >![image](https://user-images.githubusercontent.com/16795993/227190241-1608d059-0d1c-4cfb-a642-18b53aaa1366.png)
 
-
+## 2.2 show 指令
+###  2.2.1 show db|database
+#### 功能说明
+```bash
+   功能： 用于查看数据库的相关信息,包括当前选中的库,以及库的大小
+   用法： show db|database
+```
