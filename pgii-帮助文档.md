@@ -95,5 +95,10 @@ pgii 是一个PostgreSql cli的工具,对PostgreSql 在CMD或者,采用Golang进
           equal    用于过滤view_name中等于value的值
 ```
 #### 指令示例
-**列出所有视图**<br />
-![image](https://user-images.githubusercontent.com/16795993/227194377-af21ae92-1bc2-4aac-9cb0-0498957de85b.png)<br />
+***列出所有视图***<br />
+> ![image](https://user-images.githubusercontent.com/16795993/227194377-af21ae92-1bc2-4aac-9cb0-0498957de85b.png)<br />
+> ***filter视图***<br />
+> ![image](https://user-images.githubusercontent.com/16795993/227195144-32cb47db-bb83-4ea7-bafa-67c17e7f56ff.png)<br />
+> ***equal视图***<br />
+> ![image](https://user-images.githubusercontent.com/16795993/227195345-4d6013f1-954f-474b-a561-bc8141dfbf57.png)
+
