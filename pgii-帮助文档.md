@@ -65,4 +65,11 @@ pgii 是一个PostgreSql cli的工具,对PostgreSql 在CMD或者,采用Golang进
 ```
 #### 指令示例
 > ![image](https://user-images.githubusercontent.com/16795993/227191313-f14b9a76-0cd2-44d1-b427-8ac9b895da82.png)
-
+###  2.2.2 show sc|schema
+#### 功能说明
+```bash
+   功能： 用于查看数据库的相关模式信息,包括当前选中的模式
+   用法： show sc|schema
+```
+#### 指令示例
+> ![image](https://user-images.githubusercontent.com/16795993/227191951-1ab95a57-ee18-49c3-99b9-d57968e83e54.png)
