@@ -9,3 +9,5 @@ pgii 是一个PostgreSql cli的工具,对PostgreSql 在CMD或者,采用Golang进
 - **零学习成本**：类似于MySQL Cli的指令,对熟悉mysql操作的人上手快；
 
 - **互动 Console**: 通过命令行 console。 
+
+![image](https://user-images.githubusercontent.com/16795993/227181548-f3a29f40-5e38-4673-9fd2-c8ff63033915.png)
