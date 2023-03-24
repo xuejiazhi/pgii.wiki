@@ -20,4 +20,4 @@ pgii is a PostgreSql cli tool. PostgreSql can be developed in CMD or Golang.
   -  [-p | -- password] database password # eg: -p postgres | - password = postgres
   -  [-d | - db] choose the default database for postgres # eg: -d postgres | - db = postgres
   -  [--port] Specifies port # eg: --port=5432
-` ` `
+```
