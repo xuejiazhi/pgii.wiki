@@ -38,3 +38,9 @@ Function: Used to select a database. After data is selected, you can run show db
 Usage:    use  db|database <dbName>;
           <dbName>   Data name
 ```
+#### Instruction example
+> ![image](https://user-images.githubusercontent.com/16795993/227183871-702ab1b8-c629-4241-820b-4bea6854af3c.png) <br />
+> Run the preceding command to select the database and run the "show db" command. You can view the currently selected database <br/> 
+> ![image](https://user-images.githubusercontent.com/16795993/227184971-27d98067-fbaa-4f83-9a17-7ff5a18a3bc9.png)
+> Run the "show selectdb" command to select the database. You can view the currently selected database <br/> 
+> ![image](https://user-images.githubusercontent.com/16795993/227186853-d1f2488f-283c-40f8-bc9d-5d5056743d1a.png)
