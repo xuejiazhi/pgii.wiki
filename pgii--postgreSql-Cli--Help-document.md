@@ -15,9 +15,9 @@ pgii is a PostgreSql cli tool. PostgreSql can be developed in CMD or Golang.
 **cmd**:
 ```bash
 ./pgii [-h|--host] [-u|--user] [-p|--password] [-d|--db] [--port]
-[- h | -- host] postgresql database address # eg: -h localhost | - host = localhost
-[-u | - user] database username # eg: -u postgres | - user = postgres
-[-p | -- password] database password # eg: -p postgres | - password = postgres
-[-d | - db] choose the default database for postgres # eg: -d postgres | - db = postgres
-[--port] Specifies port # eg: --port=5432
+  -  [- h | -- host] postgresql database address # eg: -h localhost | - host = localhost
+  -  [-u | - user] database username # eg: -u postgres | - user = postgres
+  -  [-p | -- password] database password # eg: -p postgres | - password = postgres
+  -  [-d | - db] choose the default database for postgres # eg: -d postgres | - db = postgres
+  -  [--port] Specifies port # eg: --port=5432
 ` ` `
