@@ -53,3 +53,10 @@ Function: This command is used to select a database schema. After selecting a da
 Usage:    use sc|schema <schemaName>
           schemaName Schema name
 ```
+####instruction Example 
+
+> ! [image](https://user-images.githubusercontent.com/16795993/227189726-8c134521-ca75-40e9-8d3b-8ef6ae30684d.png)<br />
+>  Run the preceding command to select the database mode and run the show sc command. You can view the currently selected database schema <br />
+> ! [image](https://user-images.githubusercontent.com/16795993/227190033-0062755a-a237-47df-8c54-b8d270956ba5.png)<br />
+> Run the show selectdb command to select the database mode. You can view the currently selected database schema <br />
+> ! [image](https://user-images.githubusercontent.com/16795993/227190241-1608d059-0d1c-4cfb-a642-18b53aaa1366.png)
