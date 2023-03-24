@@ -28,7 +28,7 @@ pgii is a PostgreSql cli tool. PostgreSql can be developed in CMD or Golang.
 
 ## 2.1 use instruction
 
-# # # 2.1.1 use db | database
+### 2.1.1 use db | database
 
 #### Function Description
 
