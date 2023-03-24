@@ -1,6 +1,6 @@
 # Description
 
-** A postgreSql Cli tool **
+**A postgreSql Cli tool**
 
 [![imi License](https://img.shields.io/badge/license-MIT-green)](https://github.com/xuejiazhi/pgii/blob/main/LICENSE)
 
