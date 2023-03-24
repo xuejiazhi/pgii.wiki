@@ -44,3 +44,12 @@ Usage:    use  db|database <dbName>;
 > ![image](https://user-images.githubusercontent.com/16795993/227184971-27d98067-fbaa-4f83-9a17-7ff5a18a3bc9.png)
 > Run the "show selectdb" command to select the database. You can view the currently selected database <br/> 
 > ![image](https://user-images.githubusercontent.com/16795993/227186853-d1f2488f-283c-40f8-bc9d-5d5056743d1a.png)
+
+### 2.1.2 use sc | schema
+#### Function Description
+```bash
+Function: This command is used to select a database schema. After selecting a database schema, 
+          run the show sc or show schema command to view the selected schema
+Usage:    use sc | schema & lt; schemaName&gt;
+          schemaName Schema name
+```
