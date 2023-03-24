@@ -33,7 +33,8 @@ pgii is a PostgreSql cli tool. PostgreSql can be developed in CMD or Golang.
 #### Function Description
 
 ```bash
-Function: Used to select a database. After data is selected, you can run show db or show selectdb to view the selected database
-Usage: use the db | database <dbName>;
-       dbName Data name
+Function: Used to select a database. After data is selected, you can run show db 
+          or show selectdb to view the selected database
+Usage:    use  db|database <dbName>;
+          <dbName>   Data name
 ```
