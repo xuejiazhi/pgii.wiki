@@ -10,7 +10,7 @@ pgii 是一个PostgreSql cli的工具,对PostgreSql 在CMD或者,采用Golang进
 
 - **互动 Console**: 通过命令行 console。
  
-- **喜欢点个星星star**。
+- **喜欢点个星星star或者一起开发**。
 
 # 一、登录
 ## 1.1 命令说明
@@ -121,3 +121,12 @@ pgii 是一个PostgreSql cli的工具,对PostgreSql 在CMD或者,采用Golang进
 ```
 #### 指令示例
 > ![image](https://user-images.githubusercontent.com/16795993/227198415-4c5c7e1e-797a-435d-ad9d-c97e1876da65.png)
+
+###  2.2.6 show sd|selectdb
+#### 功能说明
+```bash
+   功能： 用于查看数据库的当前选中的database 和schema；
+   用法： show sd;  show selectdb;
+```
+#### 指令示例
+> ![Uploading image.png…]()
