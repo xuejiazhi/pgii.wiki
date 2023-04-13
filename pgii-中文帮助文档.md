@@ -129,4 +129,5 @@ pgii 是一个PostgreSql cli的工具,对PostgreSql 在CMD或者,采用Golang进
    用法： show sd;  show selectdb;
 ```
 #### 指令示例
-> ![Uploading image.png…]()
+> ![image](https://user-images.githubusercontent.com/16795993/231745293-75e40485-6d93-4d38-ba63-523cb1a82a95.png)
+
