@@ -131,3 +131,11 @@ pgii 是一个PostgreSql cli的工具,对PostgreSql 在CMD或者,采用Golang进
 #### 指令示例
 > ![image](https://user-images.githubusercontent.com/16795993/231745293-75e40485-6d93-4d38-ba63-523cb1a82a95.png)
 
+###  2.2.8 show connection|conn
+#### 功能说明
+```bash
+   功能： 用于查看链接的一些参数 MAX_CONNECTION 最大连接数 SUPERUSER_RESERVED_CONNECTIONS 超级用户保留的连接数 REMAINING_CONNECTIONS 剩余连接数 INUSE_CONNECTIONS 当前正使用的连接数；
+   用法： show connection;  show conn;
+```
+#### 指令示例
+> ![image](https://user-images.githubusercontent.com/16795993/232005678-cb1b4515-ab23-4c12-a1e8-0885e993439c.png)
